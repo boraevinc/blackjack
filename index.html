@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ultimate Blackjack Trainer — basic strategy, Hi-Lo counting, deviations</title>
+  <meta name="description" content="Free blackjack trainer: exact basic strategy charts for every common rule set, Hi-Lo card counting, Illustrious 18 and Fab 4 deviations, a full table simulator, and timed counting and betting drills.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🂡</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <div class="brand">
+        <h1>Ultimate <span>Blackjack</span> Trainer</h1>
+        <small id="rules-summary"></small>
+      </div>
+      <div class="row" id="rules-bar" style="margin-top:8px"></div>
+      <nav class="tabs" id="tabs">
+        <a href="#strategy" data-view="strategy">Basic Strategy</a>
+        <a href="#hilo" data-view="hilo">Hi-Lo Counting</a>
+        <a href="#deviations" data-view="deviations">Deviations</a>
+        <a href="#play" data-view="play">Play Trainer</a>
+        <a href="#count" data-view="count">Count Drill</a>
+        <a href="#bet" data-view="bet">True Count &amp; Betting</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="view" id="view-strategy"></section>
+    <section class="view" id="view-hilo"></section>
+    <section class="view" id="view-deviations"></section>
+    <section class="view" id="view-play"></section>
+    <section class="view" id="view-count"></section>
+    <section class="view" id="view-bet"></section>
+  </main>
+
+  <footer>
+    For learning and entertainment. Card counting is legal in most places, but casinos may refuse play or ask counters to leave.
+    Basic strategy charts are computed with the site's own combinatorial analyser and match the published Wizard of Odds charts; index numbers come from the sources listed on the Deviations tab.
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
